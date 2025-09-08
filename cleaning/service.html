@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blueshine Navbar</title>
+    <link rel="stylesheet" href="style.css">
+      <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+    header {
+    margin-bottom: 40px;
+}
+
+
+
+main {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cleaning-type {
+    background-color: #fff;
+    border-radius: 8px;
+    
+    padding: 20px;
+    width: 45%; /* Adjust width for responsiveness */
+    max-width: 500px;
+    box-sizing: border-box;
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 300px; /* Adjust height as needed */
+    background-color: #e0e0e0; /* Placeholder background */
+    border-radius: 25px;
+    margin-bottom: 15px;
+    background-size: cover;
+    background-position: center;
+}
+
+.residential {
+    background-image: url('images/77e57e5a09caf5d188cfbf02502154c6.jpg'); /* Replace with your image path */
+}
+
+.commercial {
+    background-image: url('images/e58a365344294c1d668ae3000a245b8a.jpg'); /* Replace with your image path */
+}
+.deep{
+    background-image: url('images/44f0a6b1f688f1a1181c25b6237ee7da.jpg');
+}
+.move{
+    background-image: url('images/8b6b68d8046706d29e6ddb0a64408da3.jpg');
+}
+.post{
+background-image: url('images/5f84dc8a3cff3e13c18c453f8493cb8f.jpg');
+}
+.carpet{
+    background-image: url('images/a1a472c86374fc8cb836b2002e4e3b46.jpg');
+}
+h2 {
+    
+    margin-top: 0;
+}
+
+/* Basic responsiveness */
+@media (max-width: 768px) {
+    .cleaning-type {
+        width: 90%;
+    }
+}
+</style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/logo.png" alt="Blueshine Home Services Logo">
+            <span>Blueshine</span>
+        </div>
+        <nav class="nav-links">
+            <ul>
+                <li><a  href="index.html">Home</a></li>
+                <li><a class="active" href="#">Services</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="project.html">Project</a></li>
+            </ul>
+        </nav>
+        <div class="search-bar">
+            <input type="text" placeholder="Search Here...">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </div>
+          <a href="#" id="profilePic"><img src="images/profile.png" alt="Profile"></a>
+    </header>
+     <div class="container">
+        <img src="images/ea6689ef9ec70a76082645b0a92cc9cd.jpg" alt="Cleaning supplies and a cleaner" class="hero-image">
+        
+       <center>     <h2>"From kitchens to conference rooms- we</h2>
+            <h2>Clean it all.</h2>
+        <h2>Reliable service tailored to your needs."</h2></center>
+        </div>
+    </div>
+     <div id="signInModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h1>SIGNIN</h1>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Email ID" required>
+                <input type="tel" placeholder="Phone Number">
+                <input type="password" placeholder="Password" required>
+                <button type="submit">SUBMIT NOW</button>
+            </form>
+        </div>
+    </div>
+    <header>
+        <center><h1>Our Cleaning Services</h1>
+        <p>Whether it's a quick refresh or a deep clean transformation, our expert touch leaves your home or office shining.</p>
+    </center></header>
+    
+
+    <main>            <a href="service1.html" style="text-decoration: none;color: black;">
+        <section class="cleaning-type">
+
+            <div class="image-placeholder residential">
+                <!-- Image for Residential Cleaning -->
+            </div>
+            <h2 >Residential Cleaning</h2>
+        </a>    <p>General cleaning for homes, including dusting, vacuuming, mopping, and tidying up living areas, bedrooms, bathrooms, and kitchens.</p>
+        </section>
+
+        <section class="cleaning-type">
+            <div class="image-placeholder commercial">
+                <!-- Image for Commercial Cleaning -->
+            </div>
+            <h2>Commercial Cleaning</h2>
+            <p>Cleaning office spaces, including desks, floors, break rooms, restrooms, and common areas to maintain a professional environment.</p>
+        </section>
+         <section class="cleaning-type">
+            <div class="image-placeholder deep">
+                <!-- Image for Commercial Cleaning -->
+            </div>
+            <h2>Deep Cleaning</h2>
+            <p>A thorough cleaning of the entire property,including hard-to-reach areas, appliences, baseboards, and grout lines.</p>
+        </section>
+         <section class="cleaning-type">
+            <div class="image-placeholder move">
+                <!-- Image for Commercial Cleaning -->
+            </div>
+            <h2>Move-In/Move-Out Cleaning</h2>
+            <p>Specialized cleaning for properties being vacated or prepared for new occupants, focusing on removing dirt, stains, and residue.</p>
+        </section>
+         <section class="cleaning-type">
+            <div class="image-placeholder post">
+                <!-- Image for Commercial Cleaning -->
+            </div>
+            <h2>Post-Construction Cleaning</h2>
+            <p>Removing dust, debris, and construction materials after renovation or new construction projects, leaving the space ready for use.</p>
+        </section>
+         <section class="cleaning-type">
+            <div class="image-placeholder carpet">
+                <!-- Image for Commercial Cleaning -->
+            </div>
+            <h2>Carpet and Upholstery Cleaning</h2>
+            <p>A through cleaning of the entire property, including hard-to-reach areas, applinaces, baseboards, and grout lines.</p>
+        </section>
+    </main>
+
+     <footer>
+         <div class="logo">
+            <img src="images/logo2.png" alt="Blueshine Home Services Logo" width="100px"style="height: 100px;">
+            <span>Blueshine
+                <p>2025 Blueshine Limited</p>
+            </span>
+        </div>
+    <div class="footer-container">
+        
+        <div class="footer-section company-info">
+            <h3>Company</h3>
+            <ul>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Blueshine corporate</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Team</a></li>
+            </ul>
+        </div>
+        <div class="footer-section contact-info">
+            <h3>Contact us</h3>
+            <ul>
+                <li><a href="#">Help & Support</a></li>
+                <li><a href="#">Partner with us</a></li>
+                <li><a href="#">Ride with us</a></li>
+            </ul>
+        </div>
+        <div class="footer-section available-in">
+            <h3>Available in</h3>
+            <ul>
+                <li><a href="#">Coimbatore</a></li>
+                <li><a href="#">Bengaluru</a></li>
+                <li><a href="#">Chennai</a></li>
+                <li><a href="#">Kolkata</a></li>
+            </ul>
+        </div>
+        <div class="footer-section legal-info">
+            <h3>Legal</h3>
+            <ul>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Cookie policy</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+            </ul>
+        </div>
+        <div class="footer-section info-links">
+            <h3>Information</h3>
+            <ul>
+                <li><a href="#">Location</a></li>
+                <li><a href="#">Email</a></li>
+                <li><a href="#">Social Media</a></li>
+            </ul>
+            <div class="social-icons">
+                <a href="#"><img src="images/insta.png" alt="Instagram"></a>
+                <a href="#"><img src="images/fb.png" alt="Facebook"></a>
+                <a href="#"><img src="images/wha.png" alt="WhatsApp"></a>
+            </div>
+        </div>
+    </div>
+    <div class="app-download">
+        <p>For better experience, download the app now</p>
+        <div class="app-buttons">
+            <a href="#"><img src="images/google.png" alt="Get it on Google play"></a>
+            <a href="#"><img src="images/app.png" alt="Download on the App Store"></a>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2025 Blueshine Limited</p>
+    </div>
+</footer>
+<script>
+    // script.js
+document.addEventListener('DOMContentLoaded', () => {
+    const profilePic = document.getElementById('profilePic');
+    const signInModal = document.getElementById('signInModal');
+    const closeButton = document.querySelector('.close-button');
+
+    // Open modal when profile picture is clicked
+    profilePic.addEventListener('click', (event) => {
+        event.preventDefault(); // Prevent default link behavior
+        signInModal.style.display = 'flex'; // Use flex to enable centering styles
+    });
+
+    // Close modal when close button is clicked
+    closeButton.addEventListener('click', () => {
+        signInModal.style.display = 'none';
+    });
+
+    // Close modal when clicking outside the modal content
+    window.addEventListener('click', (event) => {
+        if (event.target == signInModal) {
+            signInModal.style.display = 'none';
+        }
+    });
+});
+
+</script>
+</body>
+</html>

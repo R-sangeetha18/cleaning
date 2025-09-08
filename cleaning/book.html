@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blueshine Navbar</title>
+    <link rel="stylesheet" href="style.css">
+      <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+    .containers {
+    display: flex;
+    background-color: #97c5eb;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 100%;
+    max-width: 1200px;
+    margin-left: 10%;
+}
+
+.image-sections {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f8ff; /* Slightly different background for image */
+}
+
+.image-section img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.form-section {
+    flex: 2;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-section h2 {
+    color: #333;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Include padding in width */
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+    margin-bottom: 0; /* Remove extra margin for row elements */
+}
+
+.message-group textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+button {
+    background-color: darkblue; /* Steel blue */
+    color: black;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-transform: uppercase;
+    align-self: flex-start; /* Align button to the start of the flex container */
+}
+
+button:hover {
+    background-color: #36709d;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        width: 95%;
+    }
+
+    .image-section {
+        padding: 20px;
+    }
+
+    .form-section {
+        padding: 20px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+</style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/logo.png" alt="Blueshine Home Services Logo">
+            <span>Blueshine</span>
+        </div>
+        <nav class="nav-links">
+            <ul>
+                <li><a  href="index.html">Home</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="project.html">Project</a></li>
+            </ul>
+        </nav>
+        <div class="search-bar">
+            <input type="text" placeholder="Search Here...">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </div>
+          <a href="#" id="profilePic"><img src="images/profile.png" alt="Profile"></a>
+    </header>
+     <div id="signInModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h1>SIGNIN</h1>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Email ID" required>
+                <input type="tel" placeholder="Phone Number">
+                <input type="password" placeholder="Password" required>
+                <button type="submit">SUBMIT NOW</button>
+            </form>
+        </div>
+    </div>
+    <center><h1>Book a Service</h1>
+    <p>Enjoy a spotless space eith our expect cleaning team. Affordable, eco-friendly, and tailored to your needs!</p></center>
+       <div class="containers">
+        <div class="image-sections">
+            <img src="images/5de3a35f822c32e6ebd59190d914bb2f.jpg" alt="Cleaning Service Professional">
+        </div>
+        <div class="form-section">
+            <h2>SERVICES</h2>
+            <div class="form-group">
+                <label for="services">Select Services</label>
+                <select id="services">
+                    <option value="">Select Services</option>
+                    <!-- Add more options here -->
+                </select>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="date">DATE</label>
+                    <input type="date" id="date">
+                </div>
+                <div class="form-group">
+                    <label for="time">TIME</label>
+                    <input type="time" id="time">
+                </div>
+                <div class="form-group">
+                    <label for="duration">DURATION</label>
+                    <select id="duration">
+                        <option value="">Select duration</option>
+                        <!-- Add more options here -->
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name">NAME</label>
+                    <input type="text" id="name" placeholder="Name">
+                </div>
+                <div class="form-group">
+                    <label for="email">EMAIL</label>
+                    <input type="email" id="email" placeholder="Email">
+                </div>
+                <div class="form-group">
+                    <label for="mobile">MOBILE</label>
+                    <input type="tel" id="mobile" placeholder="Mobile Number">
+                </div>
+            </div>
+
+            <div class="form-group message-group">
+                <label for="message">Have any Message?</label>
+                <textarea id="message" placeholder="Your message"></textarea>
+            </div>
+
+             <form id="appointmentForm">
+        <!-- ... your form fields ... -->
+        <button type="submit" id="sendAppointmentBtn">SEND APPOINTMENT</button>
+    </form>
+        </div>
+    </div>
+    <div id="thankYouMessage" style="display: none; text-align: center; margin-top: 50px;background-color: darkblue;width: 400px;margin-left: 40%; border-radius: 25px;padding: 5px;">
+    <h2>Thank You for Your Appointment.</h2>
+    <p style="color: black;">We will reach you soon.</p>
+    <!-- Optional: Add a link to go back to the home page or another relevant page -->
+    <!-- <a href="index.html">Back to Home</a> -->
+</div>
+
+     <footer>
+         <div class="logo">
+            <img src="images/logo2.png" alt="Blueshine Home Services Logo" width="100px"style="height: 100px;">
+            <span>Blueshine
+                <p>2025 Blueshine Limited</p>
+            </span>
+        </div>
+    <div class="footer-container">
+        
+        <div class="footer-section company-info">
+            <h3>Company</h3>
+            <ul>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Blueshine corporate</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Team</a></li>
+            </ul>
+        </div>
+        <div class="footer-section contact-info">
+            <h3>Contact us</h3>
+            <ul>
+                <li><a href="#">Help & Support</a></li>
+                <li><a href="#">Partner with us</a></li>
+                <li><a href="#">Ride with us</a></li>
+            </ul>
+        </div>
+        <div class="footer-section available-in">
+            <h3>Available in</h3>
+            <ul>
+                <li><a href="#">Coimbatore</a></li>
+                <li><a href="#">Bengaluru</a></li>
+                <li><a href="#">Chennai</a></li>
+                <li><a href="#">Kolkata</a></li>
+            </ul>
+        </div>
+        <div class="footer-section legal-info">
+            <h3>Legal</h3>
+            <ul>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Cookie policy</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+            </ul>
+        </div>
+        <div class="footer-section info-links">
+            <h3>Information</h3>
+            <ul>
+                <li><a href="#">Location</a></li>
+                <li><a href="#">Email</a></li>
+                <li><a href="#">Social Media</a></li>
+            </ul>
+            <div class="social-icons">
+                <a href="#"><img src="images/insta.png" alt="Instagram"></a>
+                <a href="#"><img src="images/fb.png" alt="Facebook"></a>
+                <a href="#"><img src="images/wha.png" alt="WhatsApp"></a>
+            </div>
+        </div>
+    </div>
+    <div class="app-download">
+        <p>For better experience, download the app now</p>
+        <div class="app-buttons">
+            <a href="#"><img src="images/google.png" alt="Get it on Google play"></a>
+            <a href="#"><img src="images/app.png" alt="Download on the App Store"></a>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2025 Blueshine Limited</p>
+    </div>
+</footer>
+<script>
+   
+    document.addEventListener('DOMContentLoaded', function() {
+        const appointmentForm = document.getElementById('appointmentForm');
+        const thankYouMessage = document.getElementById('thankYouMessage');
+
+        appointmentForm.addEventListener('submit', function(event) {
+            // Prevent the default form submission that would reload the page
+            event.preventDefault(); 
+
+            // Optionally, add form validation here before showing the message
+            // if (!validateForm()) {
+            //     return; // Stop if validation fails
+            // }
+
+            // Hide the form
+            appointmentForm.style.display = 'block';
+
+            // Show the thank you message
+            thankYouMessage.style.display = 'block';
+        });
+
+        
+        function validateForm() {
+          
+            const nameInput = document.getElementById('name'); 
+           if (nameInput && nameInput.value.trim() === '') {
+                 alert('Please enter your name.');
+                 nameInput.focus();
+                 return false;
+            }
+             return true; 
+         }
+    });
+
+    // script.js
+document.addEventListener('DOMContentLoaded', () => {
+    const profilePic = document.getElementById('profilePic');
+    const signInModal = document.getElementById('signInModal');
+    const closeButton = document.querySelector('.close-button');
+
+    // Open modal when profile picture is clicked
+    profilePic.addEventListener('click', (event) => {
+        event.preventDefault(); // Prevent default link behavior
+        signInModal.style.display = 'flex'; // Use flex to enable centering styles
+    });
+
+    // Close modal when close button is clicked
+    closeButton.addEventListener('click', () => {
+        signInModal.style.display = 'none';
+    });
+
+    // Close modal when clicking outside the modal content
+    window.addEventListener('click', (event) => {
+        if (event.target == signInModal) {
+            signInModal.style.display = 'none';
+        }
+    });
+});
+
+</script>
+
+</body>
+</html>

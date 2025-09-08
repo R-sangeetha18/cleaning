@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blueshine Navbar</title>
+    <link rel="stylesheet" href="style.css">
+      <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+    .container8 {
+    display: flex;
+    flex-wrap: wrap; /* Allows cards to wrap to the next line on smaller screens */
+    gap: 20px; /* Space between the cards */
+    max-width: 1200px; /* Max width of the container */
+    justify-content: center;
+    margin-left: 10%;
+}
+
+.service-card {
+ 
+    border-radius: 8px;
+
+    padding: 20px;
+    text-align: center;
+    flex: 1; /* Allows cards to grow and shrink */
+    min-width: 500px; /* Minimum width before wrapping */
+    max-width: 55%; /* Max width to ensure two columns */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.service-card img {
+    max-width: 100%;
+    border-radius: 25px;
+    margin-bottom: 15px;
+    height: 400px;
+}
+
+.service-card h2 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: darkblue; /* Button color */
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 15px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .service-card {
+        max-width: 100%; /* Stack cards vertically on small screens */
+    }
+}
+</style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/logo.png" alt="Blueshine Home Services Logo">
+            <span>Blueshine</span>
+        </div>
+        <nav class="nav-links">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a class="active" href="project.html">Project</a></li>
+            </ul>
+        </nav>
+        <div class="search-bar">
+            <input type="text" placeholder="Search Here...">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </div>
+          <a href="#" id="profilePic"><img src="images/profile.png" alt="Profile"></a>
+    </header>
+     <div id="signInModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h1>SIGNIN</h1>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Email ID" required>
+                <input type="tel" placeholder="Phone Number">
+                <input type="password" placeholder="Password" required>
+                <button type="submit">SUBMIT NOW</button>
+            </form>
+        </div>
+    </div>
+     <div class="container">
+        <img src="images/3ab434882faef72433cea54441101c4c.jpg" alt="Cleaning supplies and a cleaner" class="hero-image">
+        
+       <center>     <h2>"Every project, perfectly polished.</h2>
+            <h2>We don't just clean-we transform spaces."</h2></center>
+        </div>
+    </div>
+ <div class="container8">
+        <div class="service-card">
+            <img src="images/77e57e5a09caf5d188cfbf02502154c6.jpg" alt="Residential Cleaning">
+            <h2>Residential Cleaning</h2>
+            <a href="project1.html" class="btn">VIEW PROJECT</a>
+        </div>
+        <div class="service-card">
+            <img src="images/e58a365344294c1d668ae3000a245b8a.jpg" alt="Commercial Cleaning">
+            <h2>Commercial Cleaning</h2>
+            <a href="#" class="btn">VIEW PROJECT</a>
+        </div>
+          <div class="service-card">
+            <img src="images/5f84dc8a3cff3e13c18c453f8493cb8f.jpg" alt="Commercial Cleaning">
+            <h2>Post-Construction Cleaning</h2>
+            <a href="#" class="btn">VIEW PROJECT</a>
+        </div>
+          <div class="service-card">
+            <img src="images/a1a472c86374fc8cb836b2002e4e3b46.jpg" alt="Commercial Cleaning">
+            <h2>Carpet and Upsolstery cleaning</h2>
+            <a href="#" class="btn">VIEW PROJECT</a>
+        </div>
+         <div class="service-card">
+            <img src="images/44f0a6b1f688f1a1181c25b6237ee7da.jpg" alt="Commercial Cleaning">
+            <h2>Deep Cleaning</h2>
+            <a href="#" class="btn">VIEW PROJECT</a>
+        </div>
+         <div class="service-card">
+            <img src="images/8b6b68d8046706d29e6ddb0a64408da3.jpg" alt="Commercial Cleaning">
+            <h2>Move-In/Move-Out Cleaning</h2>
+            <a href="#" class="btn">VIEW PROJECT</a>
+        </div>
+    </div>
+
+      <footer>
+         <div class="logo">
+            <img src="images/logo2.png" alt="Blueshine Home Services Logo" width="100px"style="height: 100px;">
+            <span>Blueshine
+                <p>2025 Blueshine Limited</p>
+            </span>
+        </div>
+    <div class="footer-container">
+        
+        <div class="footer-section company-info">
+            <h3>Company</h3>
+            <ul>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Blueshine corporate</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Team</a></li>
+            </ul>
+        </div>
+        <div class="footer-section contact-info">
+            <h3>Contact us</h3>
+            <ul>
+                <li><a href="#">Help & Support</a></li>
+                <li><a href="#">Partner with us</a></li>
+                <li><a href="#">Ride with us</a></li>
+            </ul>
+        </div>
+        <div class="footer-section available-in">
+            <h3>Available in</h3>
+            <ul>
+                <li><a href="#">Coimbatore</a></li>
+                <li><a href="#">Bengaluru</a></li>
+                <li><a href="#">Chennai</a></li>
+                <li><a href="#">Kolkata</a></li>
+            </ul>
+        </div>
+        <div class="footer-section legal-info">
+            <h3>Legal</h3>
+            <ul>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Cookie policy</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+            </ul>
+        </div>
+        <div class="footer-section info-links">
+            <h3>Information</h3>
+            <ul>
+                <li><a href="#">Location</a></li>
+                <li><a href="#">Email</a></li>
+                <li><a href="#">Social Media</a></li>
+            </ul>
+            <div class="social-icons">
+                <a href="#"><img src="images/insta.png" alt="Instagram"></a>
+                <a href="#"><img src="images/fb.png" alt="Facebook"></a>
+                <a href="#"><img src="images/wha.png" alt="WhatsApp"></a>
+            </div>
+        </div>
+    </div>
+    <div class="app-download">
+        <p>For better experience, download the app now</p>
+        <div class="app-buttons">
+            <a href="#"><img src="images/google.png" alt="Get it on Google play"></a>
+            <a href="#"><img src="images/app.png" alt="Download on the App Store"></a>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2025 Blueshine Limited</p>
+    </div>
+</footer>
+<script>
+    // script.js
+document.addEventListener('DOMContentLoaded', () => {
+    const profilePic = document.getElementById('profilePic');
+    const signInModal = document.getElementById('signInModal');
+    const closeButton = document.querySelector('.close-button');
+
+    // Open modal when profile picture is clicked
+    profilePic.addEventListener('click', (event) => {
+        event.preventDefault(); // Prevent default link behavior
+        signInModal.style.display = 'flex'; // Use flex to enable centering styles
+    });
+
+    // Close modal when close button is clicked
+    closeButton.addEventListener('click', () => {
+        signInModal.style.display = 'none';
+    });
+
+    // Close modal when clicking outside the modal content
+    window.addEventListener('click', (event) => {
+        if (event.target == signInModal) {
+            signInModal.style.display = 'none';
+        }
+    });
+});
+
+</script>
+</body>
+</html>

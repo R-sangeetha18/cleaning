@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blueshine Navbar</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+    .container1 {
+    display: flex;
+    background-color: #fff;
+    border-radius: 8px;
+    
+    max-width: 1200px;
+    width: 100%;
+    overflow: hidden;
+    flex-wrap: wrap; /* Allows wrapping on smaller screens */
+    
+}
+
+.content-left {
+    flex: 1;
+    padding: 40px;
+    min-width: 450px; /* Ensure content doesn't get too narrow */
+}
+
+.content-left p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    color: black;
+    font-weight:400;
+}
+
+.content-left h2 {
+ 
+    margin-bottom: 15px;
+    font-size: 2em;
+}
+
+.content-left ul {
+    list-style: none; /* Remove default bullet points */
+    padding: 0;
+    margin: 0;
+}
+
+.content-left ul li {
+    padding: 8px 0;
+    position: relative;
+    padding-left: 25px; /* Space for custom bullet */
+    margin-bottom: 5px;
+    font-size: 1.5em;
+}
+
+.content-left ul li::before {
+    content: '\2022'; /* Unicode for a solid bullet point */
+   
+    font-size: 1.8em;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.image-right {
+    flex: 1;
+    min-width: 300px; /* Ensure image section has a minimum width */
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* Hide overflowing parts of the image if needed */
+}
+
+.image-right img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover; /* Ensures image covers the area while maintaining aspect ratio */
+}
+
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container1 {
+        flex-direction: column; /* Stack elements vertically on smaller screens */
+    }
+
+    .content-left, .image-right {
+        min-width: unset; /* Remove minimum width for smaller screens */
+        width: 100%;
+    }
+
+    .content-left {
+        padding: 20px;
+    }
+
+    .image-right img {
+        height: 300px; /* Set a fixed height for the image on smaller screens */
+        width: 100%;
+    }
+}
+.container2 {
+    display: flex; /* Enables Flexbox for layout */
+    flex-wrap: wrap; /* Allows columns to wrap on smaller screens */
+    align-items: center; /* Vertically aligns items in the center */
+    max-width: 1200px;
+    margin: 0 auto; /* Centers the container */
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+
+}
+
+.text-content {
+    flex: 1; /* Allows text content to take available space */
+    padding-right: 20px;
+    min-width: 300px; /* Ensures text content doesn't get too small */
+}
+
+.text-content h1 {
+   
+    margin-bottom: 20px;
+}
+
+.text-content ul {
+    list-style: none; /* Removes default list bullets */
+    padding: 0;
+}
+
+.text-content li {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+
+
+.image-content {
+    flex: 1; /* Allows image content to take available space */
+    display: flex;
+    justify-content: center; /* Centers the image horizontally */
+    align-items: center; /* Centers the image vertically */
+    min-width: 300px; /* Ensures image content doesn't get too small */
+}
+
+.image-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* Stacks items vertically on smaller screens */
+    }
+
+    .text-content {
+        padding-right: 0;
+        margin-bottom: 20px;
+    }
+}
+.containers {
+    max-width: 1200px;
+    width: 100%;
+    text-align: center;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    margin-left: 10%;
+
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 40px;
+    font-size: 2em;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 30px;
+    justify-content: center;
+}
+
+.service-item {
+    background-color: #fff;
+  
+    border-radius: 25px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 15px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.service-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.service-item img {
+    width: 100%;
+    height: 300px; /* Fixed height for consistency */
+    object-fit: cover; /* Ensures images cover the area without distortion */
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 15px;
+    border-radius: 35px;
+}
+
+.service-item p {
+    font-weight: bold;
+    color: #333;
+    font-size: 1.1em;
+    margin: 0;
+    padding: 0 10px;
+    text-transform: uppercase;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.5em;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr; /* Single column on small screens */
+    }
+}
+.pricing-containers {
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    margin-left: 10%;
+    max-width: 1200px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 40px;
+    font-size: 2.5em;
+}
+
+.plans-wrappers {
+    display: flex;
+    gap: 60px; /* Space between the two cards */
+    justify-content: center;
+    flex-wrap: wrap; /* Allows cards to wrap on smaller screens */
+
+}
+
+.pricing-cards {
+    background-color: #f7ff00; /* Yellow background */
+    border-radius: 10px;
+    padding: 30px 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px; /* Fixed width for the cards */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 250px; /* Ensures consistent height */
+    margin-top: 10px;
+    border: 1px solid #333;
+    
+}
+
+.pricing-cards h2 {
+    color: #333;
+    font-size: 1.5em;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.pricing-cards .price {
+    color: #000;
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.book-button{
+    background-color: #007bff; /* Blue button */
+    color: black;
+    border: 1px solid #333;
+    border-radius:25px;
+    padding: 15px 30px;
+    font-size: 1.5em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.book-now-btn:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .plans-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pricing-cards {
+        width: 80%; /* Adjust width for smaller screens */
+    }
+}
+</style>   
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/logo.png" alt="Blueshine Home Services Logo">
+            <span>Blueshine</span>
+        </div>
+        <nav class="nav-links">
+            <ul>
+                <li><a  href="index.html">Home</a></li>
+                <li><a class="active" href="#">Services</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="project.html">Project</a></li>
+            </ul>
+        </nav>
+        <div class="search-bar">
+            <input type="text" placeholder="Search Here...">
+            <button type="submit"><i class="fas fa-search"></i></button>
+        </div>
+          <a href="#" id="profilePic"><img src="images/profile.png" alt="Profile"></a>
+    </header>
+     <div id="signInModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h1>SIGNIN</h1>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Email ID" required>
+                <input type="tel" placeholder="Phone Number">
+                <input type="password" placeholder="Password" required>
+                <button type="submit">SUBMIT NOW</button>
+            </form>
+        </div>
+    </div>
+     <div class="container">
+        <img src="images/bfd525390557dcc5d9206b6149448027.jpg" alt="Cleaning supplies and a cleaner" class="hero-image">
+        
+       <center>     <h2>"Because your home deserves more than </h2>
+            <h2>just clean.</h2>
+        <h2>We bring comfort, care, and shine to</h2>
+    <h2> every room."</h2></center>
+        </div>
+    </div>
+ <div class="container">
+        <img src="images/77e57e5a09caf5d188cfbf02502154c6.jpg" alt="Cleaning supplies and a cleaner" class="hero-image">
+        
+       <center>     <h2>Resdential Cleaning </h2>
+   </center>
+        </div>
+    </div>
+     <div class="container1">
+        <div class="content-left">
+            <p>Life is busy, and your time is precious. Let us take care of the cleaning so you can enjoy a fresh, spotless living space without the hassle. Our residential cleaning services are tailored to fit your unique needs, delivering the highest standards of cleanliness and care.</p>
+            <h2>Residential Cleaning Services List</h2>
+            <ul>
+                <li>Dusting surfaces, furniture, and decor</li>
+                <li>Vacuuming and mopping floors</li>
+                <li>Wiping down countertops and tabletops</li>
+                <li>Cleaning and sanitizing bathrooms (toilets, sinks, showers, tubs)</li>
+                <li>Cleaning and sanitizing kitchen surfaces (stovetops, sinks, and appliances)</li>
+                <li>Emptying trash bins and replacing liners</li>
+                <li>Cleaning mirrors and glass surfaces</li>
+                <li>Tidying up and organizing as needed</li>
+            </ul>
+        </div>
+        <div class="image-right">
+            <img src="images/d27d1d6e6da0fb86d497d1e40db628e3.jpg" alt="Bond Cleaning Professional">
+           
+        </div>
+    </div>
+    <div class="container2">
+        <div class="text-content">
+            <h1>Why Choose Our Residential Cleaning Services?</h1>
+            <ul>
+                <li><strong>1. Experienced and Trusted Team:</strong> Our cleaners are fully trained, background-checked, and committed to delivering exceptional results.</li>
+                <li><strong>2. Customizable Cleaning Plans:</strong> Choose from one-time deep cleaning, weekly, biweekly, or monthly service options to suit your needs and budget.</li>
+                <li><strong>3. Eco-Friendly Cleaning Products:</strong> We prioritize the health of your family and the environment by using safe, non-toxic cleaning solutions.</li>
+                <li><strong>4. Attention to Detail:</strong> From dusting high shelves to scrubbing tile grout, we leave no spot untouched.</li>
+            </ul>
+        </div>
+        <div class="image-content">
+            <img src="images/c6166515706bd5ec769d52ae5237abfd.jpg" alt="Woman holding cleaning supplies">
+        </div>
+    </div>
+      <div class="containers">
+        <h1>Our Comprehensive Cleaning Services Include</h1>
+        <div class="services-grid">
+            <div class="service-item">
+                <img src="images/f8056c57c9ffb47eaa9f0c604c40697d.jpg" alt="Living Rooms">
+                <p>LIVING ROOMS</p>
+            </div>
+            <div class="service-item">
+                <img src="images/0c417e585a7d074313e130065809f452.jpg" alt="Bedrooms">
+                <p>BEDROOMS</p>
+            </div>
+            <div class="service-item">
+                <img src="images/235b470ec6e080719f1b3a00a6941545.jpg" alt="Kitchen">
+                <p>KITCHEN</p>
+            </div>
+            <div class="service-item">
+                <img src="images/6f7eab18fcf363c66948abcb65dccbbc.jpg" alt="Bathroom">
+                <p>BATHROOM</p>
+            </div>
+        </div>
+    </div>
+      <center><h1>Pricing Plans</h1></center>
+      <div class="pricing-containers">
+     
+        <div class="pricing-cards-wrappers" >
+            <div class="pricing-cards" style="width: 400px;">
+                <p class="plan-type">One Time or Monthly</p>
+                <p class="price">Rs 1000 <span>/Hour/Cleaner</span></p>
+                <button  class="book-button"><a href="book.html" style="text-decoration: none;color: #000;">BOOK NOW</a></button>
+            </div>
+            </div>
+            <div class="pricing-cards" style="margin-left: 5%;width: 400px;">
+                <p class="plan-type">Recurring (Weekly, Biweekly)</p>
+                <p class="price">Rs 900 <span>/Hour/Cleaner</span></p>
+                <button class="book-button"><a href="book.html" style="text-decoration: none;color: #000;">BOOK NOW</a></button>
+            </div>
+        </div>
+    </div>
+     <footer>
+         <div class="logo">
+            <img src="images/logo2.png" alt="Blueshine Home Services Logo" width="100px"style="height: 100px;">
+            <span>Blueshine
+                <p>2025 Blueshine Limited</p>
+            </span>
+        </div>
+    <div class="footer-container">
+        
+        <div class="footer-section company-info">
+            <h3>Company</h3>
+            <ul>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Blueshine corporate</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Team</a></li>
+            </ul>
+        </div>
+        <div class="footer-section contact-info">
+            <h3>Contact us</h3>
+            <ul>
+                <li><a href="#">Help & Support</a></li>
+                <li><a href="#">Partner with us</a></li>
+                <li><a href="#">Ride with us</a></li>
+            </ul>
+        </div>
+        <div class="footer-section available-in">
+            <h3>Available in</h3>
+            <ul>
+                <li><a href="#">Coimbatore</a></li>
+                <li><a href="#">Bengaluru</a></li>
+                <li><a href="#">Chennai</a></li>
+                <li><a href="#">Kolkata</a></li>
+            </ul>
+        </div>
+        <div class="footer-section legal-info">
+            <h3>Legal</h3>
+            <ul>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Cookie policy</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+            </ul>
+        </div>
+        <div class="footer-section info-links">
+            <h3>Information</h3>
+            <ul>
+                <li><a href="#">Location</a></li>
+                <li><a href="#">Email</a></li>
+                <li><a href="#">Social Media</a></li>
+            </ul>
+            <div class="social-icons">
+                <a href="#"><img src="images/insta.png" alt="Instagram"></a>
+                <a href="#"><img src="images/fb.png" alt="Facebook"></a>
+                <a href="#"><img src="images/wha.png" alt="WhatsApp"></a>
+            </div>
+        </div>
+    </div>
+    <div class="app-download">
+        <p>For better experience, download the app now</p>
+        <div class="app-buttons">
+            <a href="#"><img src="images/google.png" alt="Get it on Google play"></a>
+            <a href="#"><img src="images/app.png" alt="Download on the App Store"></a>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2025 Blueshine Limited</p>
+    </div>
+</footer>
+<script>
+    // script.js
+document.addEventListener('DOMContentLoaded', () => {
+    const profilePic = document.getElementById('profilePic');
+    const signInModal = document.getElementById('signInModal');
+    const closeButton = document.querySelector('.close-button');
+
+    // Open modal when profile picture is clicked
+    profilePic.addEventListener('click', (event) => {
+        event.preventDefault(); // Prevent default link behavior
+        signInModal.style.display = 'flex'; // Use flex to enable centering styles
+    });
+
+    // Close modal when close button is clicked
+    closeButton.addEventListener('click', () => {
+        signInModal.style.display = 'none';
+    });
+
+    // Close modal when clicking outside the modal content
+    window.addEventListener('click', (event) => {
+        if (event.target == signInModal) {
+            signInModal.style.display = 'none';
+        }
+    });
+});
+
+</script>
+</body>
+</html>
